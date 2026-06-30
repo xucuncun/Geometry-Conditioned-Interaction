@@ -4,6 +4,8 @@ Remote sensing promptable segmentation enables flexible human-machine interactio
 
 This repository provides the reproduction code for **Geometry-Conditioned Interaction (GCI)**, a lightweight and interpretable framework for remote sensing interactive test-time adaptation (TTA). GCI estimates Ar and Cov from internal prompt-image interactions, supervises lightweight adaptation with pseudo targets derived from final interaction masks, and converts geometry estimates into geometry-conditioned mask prompts for subsequent decoder refinement.
 
+The GCI code will be publicly released after the paper is accepted.
+
 The repository also includes the **Geometry-Stratified Interactive Evaluation Protocol (GSIEP)**, which evaluates segmentation quality and interaction efficiency across Ar and Cov regimes under a fixed interaction budget.
 
 ## Highlights
